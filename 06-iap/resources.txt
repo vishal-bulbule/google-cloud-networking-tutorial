@@ -1,0 +1,8 @@
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-ssh-any global
+vm cafe-api-1 us-central1-a
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-ssh-any global
+vm cafe-api-1 us-central1-a
+connectivity-test iap-test global
+firewall-rule cafe-allow-iap-ssh global

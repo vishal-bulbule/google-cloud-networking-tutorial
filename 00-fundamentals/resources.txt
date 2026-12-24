@@ -1,0 +1,21 @@
+vpc-network cafe-main + subnet cafe-shop global
+vpc-network bakery-net global
+subnet bakery-shop us-central1
+vpc-peering cafe-to-bakery global
+vpc-network cafe-main + subnet cafe-shop global
+vpc-network bakery-net global
+subnet bakery-shop us-central1
+vpc-peering cafe-to-bakery global
+vpc-peering bakery-to-cafe global
+subnet bakery-shop (10.20.0.0/24) us-central1
+vpc-peering bakery-to-cafe global
+vpc-network cafe-net + subnet cafe-web global
+firewall-rule cafe-ssh-open global
+vm cafe-shop-1 us-central1-a
+connectivity-test route-test global
+vpc-network cafe-net + subnet cafe-web global
+firewall-rule cafe-ssh-open global
+vm cafe-shop-1 us-central1-a
+connectivity-test route-test global
+route cafe-internet global
+connectivity-test ssh-test global

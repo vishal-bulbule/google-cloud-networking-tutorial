@@ -1,0 +1,13 @@
+# ep02 manifest (<project-id> sandbox)
+vpc-network cafe-vpc global
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+subnet cafe-data europe-west1
+2026-11-20 06:54:39 deleted cafe-vpc + cafe-web/cafe-api/cafe-data (ep02 recorded)
+vpc-network cafe-vpc global
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+subnet cafe-data europe-west1
+2026-11-21 01:05:59 deleted cafe-vpc + subnets (ep02 v2 recorded)

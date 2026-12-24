@@ -1,0 +1,15 @@
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+connectivity-test nat-test global
+cloud-router cafe-router us-central1
+cloud-nat cafe-nat us-central1
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+connectivity-test nat-test global
+cloud-router cafe-router us-central1
+cloud-nat cafe-nat us-central1

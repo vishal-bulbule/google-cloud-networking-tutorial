@@ -1,0 +1,4 @@
+#!/bin/bash
+# cafe-api-1 startup script: the private API on port 8080 (runs as its own service)
+mkdir -p /srv/cafe && echo "cafe-api: menu ok" > /srv/cafe/index.html
+systemd-run --unit cafe-api python3 -m http.server 8080 --directory /srv/cafe

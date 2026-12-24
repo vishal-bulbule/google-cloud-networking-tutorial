@@ -1,0 +1,42 @@
+setup cafe-vpc cafe-web cafe-api cafe-allow-iap-ssh tagKey:cafe-tier cafe-api-1 cafe-web-1 cafe-test-1 us-central1
+setup cafe-vpc cafe-web cafe-api cafe-allow-iap-ssh tagKey:cafe-tier cafe-api-1 cafe-web-1 cafe-test-1 us-central1
+firewall-policy cafe-fw-policy global
+policy-rules+tag-bindings cafe-fw-policy rules 1000 65000; bindings web-1, api-1 global
+vpc-network cafe-vpc + subnet cafe-web global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-web-1 us-central1-a
+vm cafe-api-1 us-central1-a
+vm cafe-test-1 us-central1-a
+vpc-network cafe-vpc + subnet cafe-web global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-web-1 us-central1-a
+vm cafe-api-1 us-central1-a
+vm cafe-test-1 us-central1-a
+firewall-rule cafe-allow-http global
+tag-key <project-id>/cafe-tier (web, api) -
+firewall-policy cafe-fw-policy (associated with cafe-vpc) global
+vpc-network cafe-vpc + subnet cafe-web global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-web-1 us-central1-a
+vm cafe-api-1 us-central1-a
+vm cafe-test-1 us-central1-a
+firewall-rule cafe-allow-http global
+tag-key <project-id>/cafe-tier (web, api) -
+firewall-policy cafe-fw-policy (associated with cafe-vpc) global
+vpc-network cafe-vpc + subnet cafe-web global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-web-1 us-central1-a
+vm cafe-api-1 us-central1-a
+vm cafe-test-1 us-central1-a
+firewall-rule cafe-allow-http global
+tag-key <project-id>/cafe-tier (web, api) -
+firewall-policy cafe-fw-policy (associated with cafe-vpc) global
+vpc-network cafe-vpc + subnet cafe-web global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-web-1 us-central1-a
+vm cafe-api-1 us-central1-a
+vm cafe-test-1 us-central1-a
+firewall-rule cafe-allow-http global
+tag-key <project-id>/cafe-tier (web, api) -
+firewall-policy cafe-fw-policy (associated with cafe-vpc) global
+policy-rule cafe-fw-policy 1000 global

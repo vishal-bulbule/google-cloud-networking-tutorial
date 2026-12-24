@@ -1,0 +1,70 @@
+# ep03 manifest (<project-id> sandbox)
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+vpc-network cafe-vpc global
+subnet cafe-api us-central1
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+2026-11-20 09:25:35 deleted cafe-api-1, cafe-allow-iap-ssh, cafe-api, cafe-vpc (ep03 recorded)
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vm cafe-api-1 us-central1-a
+2026-11-20 22:19:46 deleted ep03 v3 leftovers: cafe-api-1, cafe-allow-iap-ssh, cafe-api, cafe-vpc
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vm cafe-api-1 us-central1-a
+connectivity-test pga-test global
+2026-11-21 05:21:54 deleted ep03 v4 attempt resources
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vm cafe-api-1 us-central1-a
+connectivity-test pga-test global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vm cafe-api-1 us-central1-a
+connectivity-test pga-test global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vm cafe-api-1 us-central1-a
+connectivity-test pga-test global
+vpc-network cafe-vpc + subnet cafe-api global
+firewall-rule cafe-allow-iap-ssh global
+bucket <project-id>-cafe-sales us-central1
+object sales.csv <project-id>-cafe-sales
+vm cafe-api-1 us-central1-a
+connectivity-test pga-test global

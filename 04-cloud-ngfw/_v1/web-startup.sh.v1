@@ -1,0 +1,10 @@
+#!/bin/bash
+# cafe-web-1 startup script: a one-page café site on port 80 (runs as its own service, so it keeps serving)
+mkdir -p /srv/cafe
+cat > /srv/cafe/index.html <<'HTML'
+<!doctype html><html><head><meta charset="utf-8"><title>TechTrapture Café</title>
+<style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#fef7e0;font-family:system-ui,sans-serif}
+.c{text-align:center}.c h1{font-size:72px;margin:0;color:#202124}.c p{font-size:30px;color:#5f6368}</style></head>
+<body><div class="c"><h1>TechTrapture Café is open ☕</h1><p>Served from cafe-web-1, through the Google Cloud firewall</p></div></body></html>
+HTML
+systemd-run --unit cafe-web python3 -m http.server 80 --directory /srv/cafe
